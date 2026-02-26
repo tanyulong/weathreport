@@ -1,0 +1,12 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(cd frontend-vue:*)",
+      "Bash(curl:*)",
+      "Bash(npx vite:*)",
+      "Bash(jps:*)",
+      "Bash(netstat:*)",
+      "Bash(pkill:*)"
+    ]
+  }
+}

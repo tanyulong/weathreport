@@ -1,0 +1,11 @@
+C:\Users\tanyulong\CodeBuddy\Projects\test\backend-java\src\main\java\com\codebuddy\api\AppApiApplication.java
+C:\Users\tanyulong\CodeBuddy\Projects\test\backend-java\src\main\java\com\codebuddy\api\config\PasswordConfig.java
+C:\Users\tanyulong\CodeBuddy\Projects\test\backend-java\src\main\java\com\codebuddy\api\config\SecurityConfig.java
+C:\Users\tanyulong\CodeBuddy\Projects\test\backend-java\src\main\java\com\codebuddy\api\controller\AuthController.java
+C:\Users\tanyulong\CodeBuddy\Projects\test\backend-java\src\main\java\com\codebuddy\api\controller\UserController.java
+C:\Users\tanyulong\CodeBuddy\Projects\test\backend-java\src\main\java\com\codebuddy\api\dto\UserDto.java
+C:\Users\tanyulong\CodeBuddy\Projects\test\backend-java\src\main\java\com\codebuddy\api\dto\UserRegistrationRequest.java
+C:\Users\tanyulong\CodeBuddy\Projects\test\backend-java\src\main\java\com\codebuddy\api\model\User.java
+C:\Users\tanyulong\CodeBuddy\Projects\test\backend-java\src\main\java\com\codebuddy\api\repository\UserRepository.java
+C:\Users\tanyulong\CodeBuddy\Projects\test\backend-java\src\main\java\com\codebuddy\api\service\impl\UserServiceImpl.java
+C:\Users\tanyulong\CodeBuddy\Projects\test\backend-java\src\main\java\com\codebuddy\api\service\UserService.java
